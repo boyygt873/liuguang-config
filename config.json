@@ -19,11 +19,11 @@
     "xhs": false
   },
   "latest_version": {
-    "code": 34,
-    "name": "2.1.0-alpha.24",
+    "code": 35,
+    "name": "2.1.0-alpha.25",
     "apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/app-release.apk?sharecode=232SUORMIT",
     "lite_apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/app-release-lite.apk?sharecode=232SUORMIT",
-    "changelog": "新增：批量下载停止/暂停——主页与热点批量准备中可一键停止；任务中心支持全部暂停/继续/停止全部"
+    "changelog": "修复：快手一键登录白屏（直达登录页+自动重试+可换手机版/手动粘贴兜底）；自愈能力：快手/小红书参数云端热更、失败上报、下载云端代理兜底"
   },
   "pc_version": {
     "code": 12,
@@ -34,5 +34,20 @@
     "wechat_id": "48486858",
     "qr_url": "https://liuguang-config-1259650665.cos.ap-guangzhou.myqcloud.com/contact/wechat_qr.jpg",
     "tip": "添加时请备注「激活码」，付款后当场发码。激活码一经售出，不支持退换。"
+  },
+  "kuaishou": {
+    "ua_mobile": "Mozilla/5.0 (Linux; Android 15; M2012K11AC Build/AP3A.210905.016; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/122.0.0.0 Mobile Safari/537.36",
+    "ua_desktop": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "graphql_url": "https://www.kuaishou.com/graphql",
+    "short_video_base": "https://www.kuaishou.com/short-video/"
+  },
+  "xiaohongshu": {
+    "ua_desktop": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
+    "ua_mobile": "Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Mobile Safari/537.36",
+    "download_referers": [
+      "https://www.xiaohongshu.com/",
+      "",
+      "https://www.douyin.com/"
+    ]
   }
 }
