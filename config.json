@@ -22,8 +22,8 @@
     "code": 37,
     "name": "2.1.0-alpha.27",
     "apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/app-release.apk?sharecode=232SUORMIT",
-    "lite_apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/app-release-lite.apk?sharecode=232SUORMIT",
-    "changelog": "登录优化：抖音一键登录自动弹出登录框（含滑块验证引导）；快手登录新增 passport 独立登录域候选链、失败自动换方式重试并前置「电脑登录+同步手机」引导"
+    "lite_apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/liuguang_lite_2.1.0-alpha.27.apk?sharecode=232SUORMIT",
+    "changelog": "登录优化：抖音一键登录自动弹出登录框（含滑块验证引导）；快手登录新增 passport 独立登录域候选链、失败自动换方式重试并前置「电脑登录+同步手机」引导；修复：下载文件名带版本号，避免浏览器重复使用旧安装包"
   },
   "pc_version": {
     "code": 12,
