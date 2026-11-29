@@ -26,9 +26,10 @@
     "changelog": "完整版与精简版同步更新至 alpha.28：修复 lite 误下完整版的升级横幅 bug；含抖音登录框自动点击、快手 passport 域候选链、解析失败本地日志（无网络上报）等全部登录与自愈优化"
   },
   "pc_version": {
-    "code": 12,
-    "name": "1.4.6",
-    "pc_url": "https://a0e92c7697f2193d5.app.workbuddy.host/liuguang_v1.4.6_PC.zip?sharecode=232SUORMIT"
+    "code": 13,
+    "name": "1.5.0",
+    "pc_url": "https://a0e92c7697f2193d5.app.workbuddy.host/liuguang_v1.5.0_PC.zip?sharecode=232SUORMIT",
+    "pc_changelog": "新增内嵌登录：设置页点「抖音/快手/小红书/B站登录」，应用内扫码后 Cookie 自动保存；手机端用「从同步文本导入」完成同步"
   },
   "contact": {
     "wechat_id": "48486858",
