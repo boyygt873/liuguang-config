@@ -19,11 +19,11 @@
     "xhs": false
   },
   "latest_version": {
-    "code": 35,
-    "name": "2.1.0-alpha.25",
+    "code": 36,
+    "name": "2.1.0-alpha.26",
     "apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/app-release.apk?sharecode=232SUORMIT",
     "lite_apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/app-release-lite.apk?sharecode=232SUORMIT",
-    "changelog": "修复：快手一键登录白屏（直达登录页+自动重试+可换手机版/手动粘贴兜底）；自愈能力：快手/小红书参数云端热更、失败上报、下载云端代理兜底"
+    "changelog": "自愈体系改为零服务器方案：解析/下载失败自动记录本地诊断日志，设置页导出即可发回排查（无任何网络上报）；快手一键登录修复保留"
   },
   "pc_version": {
     "code": 12,
