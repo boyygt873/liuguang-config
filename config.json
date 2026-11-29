@@ -21,9 +21,9 @@
   "latest_version": {
     "code": 38,
     "name": "2.1.0-alpha.28",
-    "apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/app-release.apk?sharecode=232SUORMIT",
+    "apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/liuguang_full_2.1.0-alpha.28.apk?sharecode=232SUORMIT",
     "lite_apk_url": "https://a0e92c7697f2193d5.app.workbuddy.host/liuguang_lite_2.1.0-alpha.28.apk?sharecode=232SUORMIT",
-    "changelog": "修复：lite 用户点「更新」误下载完整版包的 bug（升级横幅改用 lite 专属链接）；含 alpha.27 全部登录优化"
+    "changelog": "完整版与精简版同步更新至 alpha.28：修复 lite 误下完整版的升级横幅 bug；含抖音登录框自动点击、快手 passport 域候选链、解析失败本地日志（无网络上报）等全部登录与自愈优化"
   },
   "pc_version": {
     "code": 12,
